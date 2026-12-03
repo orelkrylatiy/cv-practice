@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, model weights and generated output
+data/*
+!data/README.md
+*.pt
+*.pth
+*.onnx
+outputs/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
